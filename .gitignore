@@ -1,0 +1,8 @@
+# Ignores large model files & local outputs
+models/*.gguf
+*.gguf
+*.wav
+*.json
+__pycache__/
+.ipynb_checkpoints/
+.env
