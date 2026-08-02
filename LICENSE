@@ -1,0 +1,30 @@
+Copyright (c) 2026 Maventlabs / Tim TuturAI. All Rights Reserved.
+
+PREAMBLE
+This software, source code, AI pipeline architecture, models, and associated documentation 
+(the "Software") were developed as an educational innovation project for the Lomba Inovasi Digital Mahasiswa (LIDM).
+
+TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+1. RESTRICTION ON COPYING AND REPRODUCTION
+Permission is strictly DENIED for any individual, team, or entity to copy, reproduce, modify, 
+merge, publish, distribute, sublicense, sell, or host copies of the Software, in whole or in part, 
+without prior explicit written permission from the copyright holders (Maventlabs / Tim TuturAI).
+
+2. NO COMPETITIVE OR COMMERCIAL USE
+The Software, including its code structures, prompts, datasets, and technical documentation, 
+may NOT be used, adapted, or submitted for any other competitions, academic works, or 
+commercial products without formal written authorization.
+
+3. INSPECTION AND VIEWING ONLY
+The source code in this repository is provided solely for demonstration, peer review, portfolio 
+evaluation, and educational inspection purposes. Public availability on GitHub does NOT 
+grant any license or right to use the source code.
+
+4. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, 
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR 
+PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE 
+FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR 
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER 
+DEALINGS IN THE SOFTWARE.
